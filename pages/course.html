@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course & Assessment - Brain Pages</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Brain Pages</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Course Header -->
+    <section class="hero">
+      <div class="container">
+        <div style="text-align: center;">
+          <h1 data-inject="h">Course Lesson</h1>
+          <p style="font-size: 1.1rem; color: rgba(255, 255, 255, 0.9);" data-inject="s">Complete the lesson and pass the assessment</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Lesson -->
+    <section class="p-3">
+      <div class="container">
+        <div style="max-width: 900px; margin: 0 auto;">
+          <h2>Video Lesson</h2>
+          <div class="video-container" data-inject="video"></div>
+          
+          <div class="mt-3">
+            <h3>Lesson Overview</h3>
+            <p data-inject="o">Watch the video above and then complete the assessment below to earn your certificate.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Assessment Section -->
+    <section class="p-3" style="background-color: #f8f9fa;">
+      <div class="container">
+        <div style="max-width: 700px; margin: 0 auto;">
+          <h2>Assessment</h2>
+          <p style="margin-bottom: 2rem;">Answer the following questions to test your understanding. You must score <span data-inject="score">70%</span> or higher to pass.</p>
+
+          <form id="quiz-form" onsubmit="handleQuizSubmit(event)">
+            <!-- Question 1 -->
+            <div class="quiz-question">
+              <h4>Question 1: What is the main topic of this lesson?</h4>
+              <div class="quiz-option">
+                <input type="radio" id="q1a" name="question1" value="a" required>
+                <label for="q1a">Option A - Core concept introduction</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q1b" name="question1" value="b">
+                <label for="q1b">Option B - Advanced techniques</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q1c" name="question1" value="c">
+                <label for="q1c">Option C - Case studies</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q1d" name="question1" value="d">
+                <label for="q1d">Option D - Implementation strategies</label>
+              </div>
+            </div>
+
+            <!-- Question 2 -->
+            <div class="quiz-question">
+              <h4>Question 2: Which of the following is a key principle?</h4>
+              <div class="quiz-option">
+                <input type="radio" id="q2a" name="question2" value="a" required>
+                <label for="q2a">Option A - Consistency and practice</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q2b" name="question2" value="b">
+                <label for="q2b">Option B - Quick fixes only</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q2c" name="question2" value="c">
+                <label for="q2c">Option C - Avoid all challenges</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q2d" name="question2" value="d">
+                <label for="q2d">Option D - Work alone always</label>
+              </div>
+            </div>
+
+            <!-- Question 3 -->
+            <div class="quiz-question">
+              <h4>Question 3: How should you apply what you've learned?</h4>
+              <div class="quiz-option">
+                <input type="radio" id="q3a" name="question3" value="a" required>
+                <label for="q3a">Option A - Start with small, manageable steps</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q3b" name="question3" value="b">
+                <label for="q3b">Option B - Wait for perfect conditions</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q3c" name="question3" value="c">
+                <label for="q3c">Option C - Never try new approaches</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q3d" name="question3" value="d">
+                <label for="q3d">Option D - Only do it once</label>
+              </div>
+            </div>
+
+            <!-- Question 4 -->
+            <div class="quiz-question">
+              <h4>Question 4: What is the benefit of continuous learning?</h4>
+              <div class="quiz-option">
+                <input type="radio" id="q4a" name="question4" value="a" required>
+                <label for="q4a">Option A - Staying competitive and growing</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q4b" name="question4" value="b">
+                <label for="q4b">Option B - It's a waste of time</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q4c" name="question4" value="c">
+                <label for="q4c">Option C - Only for experts</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q4d" name="question4" value="d">
+                <label for="q4d">Option D - Not necessary</label>
+              </div>
+            </div>
+
+            <!-- Question 5 -->
+            <div class="quiz-question">
+              <h4>Question 5: What should you do if you struggle with the material?</h4>
+              <div class="quiz-option">
+                <input type="radio" id="q5a" name="question5" value="a" required>
+                <label for="q5a">Option A - Seek support and review the lesson again</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q5b" name="question5" value="b">
+                <label for="q5b">Option B - Give up immediately</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q5c" name="question5" value="c">
+                <label for="q5c">Option C - Skip to the next lesson</label>
+              </div>
+              <div class="quiz-option">
+                <input type="radio" id="q5d" name="question5" value="d">
+                <label for="q5d">Option D - Ignore the difficulty</label>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 2rem; font-size: 1.1rem;">Submit Assessment</button>
+          </form>
+
+          <!-- Results Section (Hidden by default) -->
+          <div id="results" style="display: none; margin-top: 2rem;">
+            <div id="result-content"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Brain Pages. All rights reserved.</p>
+      <p>Campaign: <span id="campaign-label">direct</span></p>
+    </div>
+  </footer>
+
+  <script src="../js/controller.js"></script>
+  <script>
+    // Answer key (a=correct answer)
+    const answerKey = {
+      question1: 'a',
+      question2: 'a',
+      question3: 'a',
+      question4: 'a',
+      question5: 'a'
+    };
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const controller = new BrainController();
+      document.getElementById('campaign-label').textContent = controller.getCampaign();
+    });
+
+    function handleQuizSubmit(event) {
+      event.preventDefault();
+
+      // Get form data
+      const formData = new FormData(document.getElementById('quiz-form'));
+      let correctAnswers = 0;
+      const totalQuestions = Object.keys(answerKey).length;
+
+      // Check answers
+      Object.keys(answerKey).forEach(question => {
+        const userAnswer = formData.get(question);
+        if (userAnswer === answerKey[question]) {
+          correctAnswers++;
+        }
+      });
+
+      // Calculate score
+      const score = Math.round((correctAnswers / totalQuestions) * 100);
+      const passingScore = parseInt(document.querySelector('[data-inject="score"]').textContent) || 70;
+      const passed = score >= passingScore;
+
+      // Display results
+      displayResults(score, correctAnswers, totalQuestions, passed, passingScore);
+    }
+
+    function displayResults(score, correctAnswers, totalQuestions, passed, passingScore) {
+      const resultsDiv = document.getElementById('results');
+      const resultContent = document.getElementById('result-content');
+
+      if (passed) {
+        resultContent.innerHTML = `
+          <div class="quiz-result pass">
+            <h3>🎉 Congratulations!</h3>
+            <p style="font-size: 1.2rem; margin: 1rem 0;">You Passed!</p>
+            <p>Your Score: <strong>${score}%</strong> (${correctAnswers}/${totalQuestions} correct)</p>
+            <p style="margin-top: 1.5rem;">You have successfully completed this course.</p>
+            
+            <div class="certificate mt-3">
+              <h3>Certificate of Completion</h3>
+              <p style="margin-top: 1rem; font-size: 1.1rem;">This certifies that you have successfully completed</p>
+              <p style="font-size: 1.3rem; font-weight: bold; margin: 1rem 0;" id="cert-course-name">Course Lesson</p>
+              <p style="margin-top: 1rem; font-size: 0.95rem;">with a passing score of ${score}%</p>
+              <p style="margin-top: 2rem; font-size: 0.9rem;">Issued: ${new Date().toLocaleDateString()}</p>
+              <button class="btn btn-primary" style="margin-top: 1.5rem;" onclick="downloadCertificate()">Download Certificate</button>
+            </div>
+            
+            <div style="margin-top: 2rem; text-align: center;">
+              <a href="#" class="btn btn-success">Next Lesson</a>
+            </div>
+          </div>
+        `;
+      } else {
+        resultContent.innerHTML = `
+          <div class="quiz-result fail">
+            <h3>Not Quite There Yet</h3>
+            <p style="font-size: 1.2rem; margin: 1rem 0;">Keep Learning</p>
+            <p>Your Score: <strong>${score}%</strong> (${correctAnswers}/${totalQuestions} correct)</p>
+            <p style="margin-top: 1rem;">You need a score of <strong>${passingScore}%</strong> to pass.</p>
+            <p style="margin-top: 1.5rem;">Review the lesson material and try again.</p>
+            <button class="btn btn-primary" style="margin-top: 1.5rem;" onclick="location.reload()">Retake Assessment</button>
+          </div>
+        `;
+      }
+
+      // Update certificate course name
+      const courseTitle = document.querySelector('section.hero h1').textContent;
+      const certCourseName = document.getElementById('cert-course-name');
+      if (certCourseName) {
+        certCourseName.textContent = courseTitle;
+      }
+
+      resultsDiv.style.display = 'block';
+      document.getElementById('quiz-form').style.display = 'none';
+      window.scrollTo(0, resultsDiv.offsetTop - 100);
+    }
+
+    function downloadCertificate() {
+      alert('Certificate download functionality would be integrated with your backend system. This is a frontend-only integration point.');
+    }
+  </script>
+</body>
+</html>

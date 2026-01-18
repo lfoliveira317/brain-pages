@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webinar - Brain Pages</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Brain Pages</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Webinar Header -->
+    <section class="hero" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+      <div class="container">
+        <div style="text-align: center;">
+          <h1 data-inject="h">Exclusive Webinar</h1>
+          <p style="font-size: 1.25rem; color: rgba(255, 255, 255, 0.9);" data-inject="s">Discover the secrets to success</p>
+          <div style="margin-top: 1rem;">
+            <span style="background-color: rgba(255, 255, 255, 0.2); padding: 0.5rem 1rem; border-radius: 20px; display: inline-block;">
+              🔴 LIVE NOW
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video Section -->
+    <section class="p-3">
+      <div class="container">
+        <div style="max-width: 900px; margin: 0 auto;">
+          <div class="video-container" data-inject="video"></div>
+          
+          <!-- Urgency Message -->
+          <div class="offer-stack mt-3">
+            <h3>⏰ Limited Time Offer</h3>
+            <p data-inject="o">This exclusive offer is only available during this webinar</p>
+            <p style="margin-top: 1rem; font-weight: 600; color: #dc3545;">
+              <span data-inject="score">Offer expires in 24 hours</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="p-3" style="background-color: #f8f9fa;">
+      <div class="container">
+        <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+          <h2>Ready to Take Action?</h2>
+          <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+            Don't miss this opportunity. Secure your spot now.
+          </p>
+          
+          <div class="price-section">
+            <p style="color: #666; margin-bottom: 0.5rem;">Special Webinar Price:</p>
+            <div class="price" data-inject="price">$197</div>
+            <p style="color: #999; margin-top: 0.5rem;">Limited spots available</p>
+          </div>
+
+          <form onsubmit="handleWebinarSignup(event)" style="margin-top: 2rem;">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" required>
+            </div>
+            <button type="submit" class="btn btn-success" style="width: 100%; font-size: 1.1rem; padding: 1.25rem;">
+              Secure My Spot Now
+            </button>
+          </form>
+
+          <p style="margin-top: 1rem; font-size: 0.9rem; color: #999;">
+            Secure payment • 30-day guarantee • Instant access
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Proof / Testimonials -->
+    <section class="p-3">
+      <div class="container">
+        <div style="max-width: 700px; margin: 0 auto;">
+          <h2 style="text-align: center;">What Others Are Saying</h2>
+          
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 2rem;">
+            <div style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #ffc107;">
+              <p style="font-style: italic; margin-bottom: 1rem;">"This webinar completely changed my perspective. Highly recommended!"</p>
+              <p style="font-weight: 600;">— Sarah M.</p>
+            </div>
+            <div style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #ffc107;">
+              <p style="font-style: italic; margin-bottom: 1rem;">"The insights shared were invaluable. Worth every penny."</p>
+              <p style="font-weight: 600;">— James T.</p>
+            </div>
+            <div style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #ffc107;">
+              <p style="font-style: italic; margin-bottom: 1rem;">"I've already implemented the strategies and seeing results!"</p>
+              <p style="font-weight: 600;">— Maria L.</p>
+            </div>
+            <div style="background-color: #f8f9fa; padding: 1.5rem; border-radius: 8px; border-left: 4px solid #ffc107;">
+              <p style="font-style: italic; margin-bottom: 1rem;">"Best investment I made this year. Thank you!"</p>
+              <p style="font-weight: 600;">— David K.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="p-3" style="background-color: #f8f9fa;">
+      <div class="container">
+        <div style="max-width: 700px; margin: 0 auto;">
+          <h2>Frequently Asked Questions</h2>
+          
+          <div style="margin-top: 2rem;">
+            <div style="margin-bottom: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem;">Is this webinar live or recorded?</h4>
+              <p>This is an evergreen recorded webinar available 24/7. You can watch it anytime that works for you.</p>
+            </div>
+            
+            <div style="margin-bottom: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem;">How long is the webinar?</h4>
+              <p>The webinar is approximately 60-90 minutes of content, plus bonus materials.</p>
+            </div>
+            
+            <div style="margin-bottom: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem;">Do I get a refund if I'm not satisfied?</h4>
+              <p>Yes! We offer a 30-day money-back guarantee. If you're not completely satisfied, we'll refund your full purchase.</p>
+            </div>
+            
+            <div style="margin-bottom: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem;">What payment methods do you accept?</h4>
+              <p>We accept all major credit cards, PayPal, and bank transfers.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="p-3">
+      <div class="container">
+        <div style="max-width: 600px; margin: 0 auto; text-align: center;">
+          <h2>Don't Miss Out</h2>
+          <p style="font-size: 1.1rem; margin-bottom: 2rem;">
+            This exclusive offer won't last long. Secure your access today.
+          </p>
+          <a href="#" class="btn btn-success" style="font-size: 1.1rem; padding: 1.25rem 2rem;" data-inject="cta">Get Instant Access</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Brain Pages. All rights reserved.</p>
+      <p>Campaign: <span id="campaign-label">direct</span></p>
+    </div>
+  </footer>
+
+  <script src="../js/controller.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const controller = new BrainController();
+      document.getElementById('campaign-label').textContent = controller.getCampaign();
+    });
+
+    function handleWebinarSignup(event) {
+      event.preventDefault();
+      
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      
+      const urlParams = new URLSearchParams(window.location.search);
+      const campaign = urlParams.get('campaign') || 'direct';
+      const price = urlParams.get('price') || '$197';
+      
+      const thankYouUrl = new URL('sales-thankyou.html', window.location.origin);
+      thankYouUrl.searchParams.set('name', name);
+      thankYouUrl.searchParams.set('email', email);
+      thankYouUrl.searchParams.set('campaign', campaign);
+      thankYouUrl.searchParams.set('price', price);
+      
+      window.location.href = thankYouUrl.toString();
+    }
+  </script>
+</body>
+</html>

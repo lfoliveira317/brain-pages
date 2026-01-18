@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Landing Page - Brain Pages</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Brain Pages</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text">
+            <h1 data-inject="h">Welcome to Our Offer</h1>
+            <p data-inject="s">Discover what's possible</p>
+            <p data-inject="o">Limited time offer available</p>
+            <a href="#form" class="btn btn-primary" data-inject="cta">Get Started Now</a>
+          </div>
+          <div>
+            <img src="" alt="Hero" class="hero-image" data-inject="img">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lead Capture Form -->
+    <section id="form" class="p-3">
+      <div class="container">
+        <div style="max-width: 500px; margin: 0 auto;">
+          <h2>Join Us Today</h2>
+          <form onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number (Optional)</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Claim Your Free Trial</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Brain Pages. All rights reserved.</p>
+      <p>Campaign: <span id="campaign-label">direct</span></p>
+    </div>
+  </footer>
+
+  <script src="../js/controller.js"></script>
+  <script>
+    // Update campaign label in footer
+    document.addEventListener('DOMContentLoaded', () => {
+      const controller = new BrainController();
+      document.getElementById('campaign-label').textContent = controller.getCampaign();
+    });
+
+    function handleFormSubmit(event) {
+      event.preventDefault();
+      
+      // Get form data
+      const name = document.getElementById('name').value;
+      const email = document.getElementById('email').value;
+      const phone = document.getElementById('phone').value;
+      
+      // Get current URL parameters
+      const urlParams = new URLSearchParams(window.location.search);
+      const campaign = urlParams.get('campaign') || 'direct';
+      
+      // Build thank you URL with form data and campaign info
+      const thankYouUrl = new URL('landing-thankyou.html', window.location.origin);
+      thankYouUrl.searchParams.set('name', name);
+      thankYouUrl.searchParams.set('email', email);
+      thankYouUrl.searchParams.set('campaign', campaign);
+      
+      // Redirect to thank you page
+      window.location.href = thankYouUrl.toString();
+    }
+  </script>
+</body>
+</html>

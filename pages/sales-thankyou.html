@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Purchase Confirmed - Brain Pages</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo">Brain Pages</div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Confirmation Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="confirmation">
+          <div class="confirmation-icon">✓</div>
+          <h2>Purchase Confirmed!</h2>
+          <p>Your premium access is ready</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Welcome & Onboarding -->
+    <section class="p-3">
+      <div class="container">
+        <div style="max-width: 700px; margin: 0 auto;">
+          <h2 data-inject="h">Welcome to Premium!</h2>
+          
+          <div class="offer-stack">
+            <h3>Your Purchase Details:</h3>
+            <ul>
+              <li id="purchase-amount">Amount: <strong data-inject="price">$97</strong></li>
+              <li>Status: <strong style="color: #28a745;">Confirmed</strong></li>
+              <li>Confirmation email sent to your inbox</li>
+              <li>Access activated immediately</li>
+            </ul>
+          </div>
+
+          <div class="mt-3">
+            <h3>What Happens Next</h3>
+            <p data-inject="s">Your onboarding begins now</p>
+            <div class="offer-stack">
+              <h3>Getting Started:</h3>
+              <ul>
+                <li>Check your email for login credentials</li>
+                <li>Download the welcome guide and quick-start checklist</li>
+                <li>Join the exclusive member community</li>
+                <li>Schedule your onboarding call (optional)</li>
+                <li>Access all premium materials immediately</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-3">
+            <h3>Access Instructions</h3>
+            <p data-inject="o">Your access details have been sent to your email</p>
+            <div style="background-color: #f0f7ff; padding: 1.5rem; border-radius: 8px; margin-top: 1rem;">
+              <p><strong>Login URL:</strong> <code style="background-color: #e9ecef; padding: 0.25rem 0.5rem; border-radius: 4px;">https://members.brainpages.com</code></p>
+              <p><strong>Username:</strong> <code style="background-color: #e9ecef; padding: 0.25rem 0.5rem; border-radius: 4px;" id="email-display">your-email@example.com</code></p>
+              <p><strong>Password:</strong> Check your email for temporary password</p>
+            </div>
+          </div>
+
+          <div class="mt-3 text-center">
+            <a href="#" class="btn btn-primary" data-inject="cta">Access Your Dashboard</a>
+          </div>
+
+          <div class="mt-3">
+            <h3>Need Help?</h3>
+            <p>Our support team is ready to assist. Contact us at support@brainpages.com or reply to your confirmation email.</p>
+            <p><strong>30-Day Money-Back Guarantee:</strong> Not satisfied? We'll refund your full purchase within 30 days, no questions asked.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2024 Brain Pages. All rights reserved.</p>
+      <p>Campaign: <span id="campaign-label">direct</span></p>
+    </div>
+  </footer>
+
+  <script src="../js/controller.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const urlParams = new URLSearchParams(window.location.search);
+      const name = urlParams.get('name') || 'Valued Customer';
+      const email = urlParams.get('email') || 'your-email@example.com';
+      const campaign = urlParams.get('campaign') || 'direct';
+      const price = urlParams.get('price') || '$97';
+      
+      // Update welcome heading
+      const welcomeHeading = document.querySelector('section.p-3 h2');
+      welcomeHeading.textContent = `Welcome, ${name}!`;
+      
+      // Update email display
+      document.getElementById('email-display').textContent = email;
+      
+      // Update campaign label
+      document.getElementById('campaign-label').textContent = campaign;
+      
+      console.log(`[Sales Thank You] Name: ${name}, Email: ${email}, Price: ${price}, Campaign: ${campaign}`);
+    });
+  </script>
+</body>
+</html>
